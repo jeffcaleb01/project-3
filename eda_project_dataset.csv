@@ -1,0 +1,21 @@
+Customer_ID,Age,Gender,Region,Category,Purchase_Amount,Rating
+1,22,Male,North,Electronics,12000,4
+2,25,Female,South,Fashion,3500,5
+3,30,Male,East,Groceries,2200,3
+4,28,Female,West,Home Decor,7600,4
+5,35,Male,North,Electronics,15000,5
+6,40,Female,South,Fashion,4800,4
+7,23,Male,East,Groceries,1800,3
+8,27,Female,West,Home Decor,8200,5
+9,32,Male,North,Electronics,13500,4
+10,29,Female,South,Fashion,4100,5
+11,24,Male,East,Groceries,2500,3
+12,31,Female,West,Home Decor,9000,4
+13,38,Male,North,Electronics,17000,5
+14,26,Female,South,Fashion,3900,4
+15,33,Male,East,Groceries,2100,3
+16,37,Female,West,Home Decor,8700,5
+17,21,Male,North,Electronics,11000,4
+18,34,Female,South,Fashion,5300,5
+19,36,Male,East,Groceries,2700,3
+20,28,Female,West,Home Decor,9400,5
